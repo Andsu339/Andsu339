@@ -17,7 +17,7 @@ Este é meu espaço para compartilhar projetos e aprendizado.
 
 ## 🛠️ Tecnologias
 
-- Python | Flask
+- Python | Flaskk
 - HTML | CSS | JavaScript
 - Git | GitHub
 - PyAutoGUI | PyWin32
