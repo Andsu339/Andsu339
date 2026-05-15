@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Olá! Eu sou Anderson
 
-<!--
-**Andsu339/Andsu339** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou apaixonado por tecnologia e estou em constante evolução.  
+Este é meu espaço para compartilhar projetos e aprendizado.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projetos
+
+| Projeto | Descrição |
+|---------|-----------|
+| [Sistema de Impressão SolidWorks](https://github.com/Andsu339/sistema-impressao-solidworks) | Automação de impressão de desenhos técnicos com Flask e PyAutoGUI |
+
+> ⏳ Mais projetos em breve: Conversor Excel → PDF, Controle de Café...
+
+---
+
+## 🛠️ Tecnologias
+
+- Python | Flask
+- HTML | CSS | JavaScript
+- Git | GitHub
+- PyAutoGUI | PyWin32
+
+---
+
+## 📫 Contato
+
+- GitHub: [Andsu339](https://github.com/Andsu339)
+- Email: anderssonfigueroo@gmail.com
+- Whats:(046)991246424
+
+---
+
+⚡ *"Código é poesia. Aprender é eterno."*
