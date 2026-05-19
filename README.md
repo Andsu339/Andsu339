@@ -1,32 +1,63 @@
-👋 Olá! Eu sou Anderson
+Olá! Eu sou Anderson
 
-Sou apaixonado por tecnologia e estou em constante evolução.
-Este é meu espaço para compartilhar projetos e aprendizado.
+Desenvolvedor em formação apaixonado por tecnologia, automação e desenvolvimento web.
 
-## 🚀 Projetos
+Atualmente estudo desenvolvimento Full Stack com foco em aplicações web, automações empresariais e sistemas modernos.
 
-### ✅ [Conversor Excel → PDF](https://github.com/Andsu339/conversor-romaneio)
-Conversão automática de planilhas para PDF com interface web e monitoramento em tempo real.
+Aqui compartilho meus projetos, aprendizados e evolução constante na programação.
 
-### ✅ [Sistema de Impressão SolidWorks](https://github.com/Andsu339/sistema-impressao-solidworks)  
-Automação de impressão de desenhos técnicos: busca por código, fila visual, pausa em erro e cancelamento.
+Projetos
+Conversor Excel → PDF
 
-### 📅 Controle de Café (planejado)
-Sistema de gestão de consumo de café.
+Sistema web para conversão automática de planilhas Excel em PDF, com monitoramento em tempo real, processamento em lote e organização automática dos arquivos.
 
-## 🛠️ Tecnologias
+Tecnologias:
 
-- **Backend:** Python, Flask
-- **Frontend:** HTML, CSS, JavaScript
-- **Automação:** PyAutoGUI, PyWin32
-- **Versionamento:** Git, GitHub
+Python • Flask • JavaScript • HTML • CSS • PyWin32
 
-## 📫 Contato
+Sistema de Impressão SolidWorks
 
-- GitHub: [Andsu339](https://github.com/Andsu339)
-- Email: anderssonfigueroo@gmail.com
-- WhatsApp: (046) 99124-6424
+Sistema de automação para impressão de desenhos técnicos do SolidWorks, com busca por código, fila visual, tratamento de erros e controle em tempo real.
 
----
+Tecnologias:
 
-⚡ *"Código é poesia. Aprender é eterno."*
+Python • Flask • JavaScript • PyAutoGUI • PyWin32
+
+Controle de Café (em desenvolvimento)
+
+Sistema Full Stack para controle de consumo de café, estoque, histórico e ranking de usuários.
+
+Tecnologias planejadas:
+
+Python • Flask • APIs REST • JavaScript • Banco de Dados
+
+Tecnologias
+Backend
+Python
+Flask
+Frontend
+HTML5
+CSS3
+JavaScript
+React
+Automação
+PyAutoGUI
+PyWin32
+Ferramentas
+Git
+GitHub
+Atualmente estudando
+React
+Git e GitHub
+Estruturação de aplicações Full Stack
+Próximos passos
+TypeScript
+Node.js
+MongoDB
+APIs REST
+Next.js
+Contato
+GitHub: Andsu339 GitHub
+Email: anderssonfigueroo@gmail.com
+
+“Código é prática. Evolução vem da constância.”
